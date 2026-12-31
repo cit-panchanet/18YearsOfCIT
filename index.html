@@ -35,7 +35,7 @@ footer{background:#fff;border-top:1px solid #e9e6e3;text-align:center;padding:22
 <label class="up" id="drop"><input class="vh" type="file" id="photo" accept="image/*"><i id="th"><svg viewBox="0 0 24 24"><path d="M20 12v7a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1h3l1.500-2.500H13"/><circle cx="11.500" cy="13" r="3"/><path d="M19 3v6M16 6h6"/></svg></i><span><b id="ut">Upload your photo *</b><small>পরিষ্কার, সামনের দিকে তাকানো প্রফেশনাল ছবি দিন</small></span></label>
 <button class="btn o" id="re" hidden style="margin-top:10px;min-height:46px;font-size:15px">ছবি আবার ক্রপ করুন</button>
 <div class="f"><label for="name">Full Name *</label><input id="name" autocapitalize="words" autocomplete="name" maxlength="60" placeholder="e.g. Arafat Ahmed"></div>
-<div class="f"><label for="des">Designation *</label><input id="des" autocapitalize="words" maxlength="60" placeholder="e.g. Sr. Faculty"></div>
+<div class="f"><label for="des">Designation *</label><input id="des" autocapitalize="words" maxlength="60" placeholder="e.g. Associate Faculty Member"></div>
 <div class="f"><label for="org">Company *</label><select id="org"></select><p class="note">Creative Business Group-এর যে প্রতিষ্ঠানে কর্মরত, সেটি নির্বাচন করুন। কার্ডে সেই প্রতিষ্ঠানের নাম বসবে।</p></div>
 <p class="err" id="err" role="alert"></p><button class="btn" id="dl"><svg viewBox="0 0 24 24"><path d="M12 10v6m-3-3 3 3 3-3M3 19V6a1 1 0 0 1 1-1h5l2 2h9a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1Z"/></svg>Download Card</button></section>
 <section class="card how"><h2><i><svg viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg></i>শেয়ার করার নির্দেশনা</h2><ol><li><b>ছবি আপলোড করুন</b> এবং ক্রপ করুন।</li><li>অফিসিয়াল <b>নাম ও পদবি</b> লিখুন এবং <b>প্রতিষ্ঠান</b> নির্বাচন করুন, প্রিভিউতে সাথে সাথে দেখতে পাবেন।</li><li><b>কার্ডটি ডাউনলোড করুন।</b></li><li><span class="ht">#CreativeIT</span><span class="ht">#18YearsOfCIT</span><span class="ht">#CBG</span><button class="cp" id="cp" type="button"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4V5a1 1 0 0 1 1-1h10v1"/></svg><em id="cpt" aria-live="polite">হ্যাশট্যাগ কপি করুন</em></button>হ্যাশট্যাগ সহ আপনার ব্যক্তিগত প্রোফাইলে (Facebook / LinkedIn) পোস্ট করুন।</li></ol></section></div>
@@ -48,7 +48,7 @@ const BASE="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAICAgICAQICA
 /* প্রতিষ্ঠানের তালিকা: প্রথমটি শুরুতে নির্বাচিত থাকে */
 const ORGS=['Creative IT Institute Panchagarh','Creative IT Institute','Creative IT Institute Chattogram','Creative Skills Ltd.','BrightSkills Ltd.','Academy for Technology & Leadership (ATL)','Creative Juniors','Movreel Studio','Dahuk','Creative Clipping Path Limited (CCPL)','Creative Space Developer','Excellence Architecture','পঞ্চনেট','Adam Preservation Services'];
 /* কিছু না লেখা পর্যন্ত প্রিভিউতে যা দেখাবে */
-const DEMO={name:'Arafat Ahmed',des:'Founder & CEO'};
+const DEMO={name:'Arafat Ahmed',des:'Associate Faculty Member'};
 const $=i=>document.getElementById(i),load=s=>new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.onerror=()=>r(null);i.src=s});
 $('yr').textContent=new Date().getFullYear();ORGS.forEach(o=>$('org').add(new Option(o,o)));let x,base,spark,img=null,view=null,shot=null,file;
 /* মাপগুলো PSD থেকে নেওয়া (১০৮০×১০৮০) */
